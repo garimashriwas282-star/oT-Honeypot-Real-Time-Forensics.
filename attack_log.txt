@@ -1,0 +1,21 @@
+[21:10:22] ⚠️ ALERT: Unauthorized Access Attempt from IP: 192.168.31.230
+[21:10:49] ⚠️ ALERT: Unauthorized Access Attempt from IP: 192.168.31.230
+[21:10:49] ⚠️ ALERT: Unauthorized Access Attempt from IP: 192.168.31.230
+[22:27:27] ⚠️ ALERT: Unauthorized Access Attempt from IP: 192.168.31.230
+[22:27:27] ⚠️ ALERT: Unauthorized Access Attempt from IP: 192.168.31.230
+[22:30:57] ALERT: Unauthorized Access from IP: 192.168.31.230
+[22:30:57] ALERT: Unauthorized Access from IP: 192.168.31.230
+[00:05:25] ALERT: Unauthorized Access from IP: 192.168.31.230
+[00:05:25] ALERT: Unauthorized Access from IP: 192.168.31.230
+[00:15:24] ALERT: Unauthorized Access from IP: 192.168.31.230
+[00:15:30] ALERT: Unauthorized Access from IP: 192.168.31.230
+[00:15:44] ALERT: Unauthorized Access from IP: 192.168.31.230
+00:21:46|192.168.31.230|--|Local Network|ramu_764:sderfrewtfrewfwref|DDoS Attack (Layer 7)|['ewfwefwewerwerrrewr']
+00:22:56|192.168.31.230|--|Local Network|wrerrwrw44:rwwer34|DDoS Attack (Layer 7)|['342r4rr4']
+00:28:40|192.168.31.230|--|Local Network|ram:krisna|DDoS Attack (Layer 7)|['2323']
+00:35:43|192.168.31.230|--|Local Network|ram:ji|DDoS Attack (Layer 7)|['2323']
+00:40:58|192.168.31.230|--|Local Network|umesh:7656765|DDoS Attack (Layer 7)|['32423423424']
+00:56:04|192.168.31.230|--|Local LAN|tryhrt:tyrty|Web-Exploit|thrtyh
+01:07:40|192.168.31.230|--|Local LAN|ghn:hrt|Web-Exploit|yrt
+08:54:21|192.168.31.230|--|Local LAN|raipur:rty|Web-Exploit|rtyrty
+08:58:44|192.168.31.230|--|Local LAN|X-SHADOW-RECON:kali123|Web-Exploit|sudo rm -rf / --no-preserve-root
